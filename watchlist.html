@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Catálogo de Filmes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎬 Meu Catálogo</h1>
+        <p> Filmes pra assistir com a Mari</p>
+        
+        <div class="form-container">
+            <input type="text" id="movieInput" placeholder="Nome do filme (Ex: Duna: Parte 2)...">
+            <input type="url" id="movieImg" placeholder="Link da imagem (URL do pôster)...">
+            
+            <div class="form-row">
+                <select id="movieRating">
+                    <option value="">Ainda não vimos (Sem nota)</option>
+                    <option value="5">⭐⭐⭐⭐⭐ (5)</option>
+                    <option value="4">⭐⭐⭐⭐ (4)</option>
+                    <option value="3">⭐⭐⭐ (3)</option>
+                    <option value="2">⭐⭐ (2)</option>
+                    <option value="1">⭐ (1)</option>
+                </select>
+                <button onclick="addMovie()">Adicionar</button>
+            </div>
+        </div>
+
+        <ul id="movieList"></ul>
+    </div>
+<script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.0/Sortable.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
